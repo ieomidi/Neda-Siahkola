@@ -64,3 +64,10 @@ GitHub Actions از JDK 17، Android SDK 35 و Gradle 8.9 استفاده می‌
 
 ## وضعیت آزمون
 سورس در مخزن قرار می‌گیرد؛ build نهایی، پرداخت واقعی، OTP، رفتار افزونه PWA و سازگاری بانک‌ها باید پس از اجرای workflow و تست روی دستگاه فیزیکی تأیید شوند.
+
+
+## تغییرات این شاخه
+- جایگزینی نسخه قدیمی Java با نسخه Kotlin/WebView.
+- انتقال workflow ساخت APK به مسیر استاندارد `.github/workflows/android.yml`.
+- حذف workflowهای تکراری و فایل‌های Java قدیمی.
+- افزودن افزونه اختیاری Neda Native App Bridge برای حالت PWA.
